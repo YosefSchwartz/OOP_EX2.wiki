@@ -1,6 +1,6 @@
-# The game is based on two parts:  
+## The game is based on two parts:  
 
-## api-
+## api-  
 
 ### Data Structures:  
 #### NodeData:  
@@ -84,13 +84,18 @@ GameFrame - the class that paints the game running based on the GameData details
 
 #### How to run the game?  
 after cloning the project, you have 2 options to run the game:  
-1. by the jar file.  
+1.by the jar file.  
 2.by running the class Ex2.  
 
 if you are using the first option, make a folder that contains a folder called "data" (the data folder from the project) and drag the Ex2.jar to the same folder that contains the data folder. run by double click or by the command "java -jar Ex2.jar <id, Game number>" or just "java -jar Ex2.jar" in the command line.  
 
 ### a simple for running the game by the login frame:  
 
+![loginPic](https://user-images.githubusercontent.com/74586829/102700875-fc754b00-4259-11eb-847a-01b884f441b8.JPG)  
+
+![login2](https://user-images.githubusercontent.com/74586829/102700898-2d558000-425a-11eb-96b7-71667bf63754.JPG)  
+
+![level10](https://user-images.githubusercontent.com/74586829/102700904-3a726f00-425a-11eb-95e1-404c66f8f2a1.JPG)  
 
 
 
