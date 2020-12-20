@@ -102,14 +102,17 @@ If the details are ok you will get that message->
 <img src="https://user-images.githubusercontent.com/74586829/102700898-2d558000-425a-11eb-96b7-71667bf63754.JPG" width="450" height="300">  
 
 The game running:     
-
   
 <img src="https://user-images.githubusercontent.com/74586829/102700904-3a726f00-425a-11eb-95e1-404c66f8f2a1.JPG" width="500" height="350">    
+
+and then you can see your final score:
+
+<img src="https://user-images.githubusercontent.com/74586829/102716555-41928f00-42e5-11eb-8ce0-abf07d57cf0f.JPG" width="300" height="170"> 
 
  Our best scores ->  
 
 |  Game number  |     Score     |
-| ------------- | ------------- |
+|     :---:     |     :---:     |
 |       1       |      242      |
 |       2       |      242      |
 |       3       |      242      |
