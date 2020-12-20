@@ -103,10 +103,35 @@ If the details are ok you will get that message->
 
 The game running:     
 
-
+  
 <img src="https://user-images.githubusercontent.com/74586829/102700904-3a726f00-425a-11eb-95e1-404c66f8f2a1.JPG" width="500" height="350">    
 
  Our best scores ->  
 
+|  Game number  |     Score     |
+| ------------- | ------------- |
+|       1       |      242      |
+|       2       |      242      |
+|       3       |      242      |
+|       4       |      242      |
+|       5       |      242      |
+|       6       |      242      |
+|       7       |      242      |
+|       8       |      242      |
+|       9       |      242      |
+|      10       |      242      |
+|      11       |      242      |
+|      12       |      242      |
+|      13       |      242      |
+|      14       |      242      |
+|      15       |      242      |
+|      16       |      242      |
+|      17       |      242      |
+|      18       |      242      |
+|      19       |      242      |
+|      20       |      242      |
+|      21       |      242      |
+|      21       |      242      |
+|      23       |      242      |
 
 
