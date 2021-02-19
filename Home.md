@@ -87,7 +87,7 @@ after cloning the project, you have 2 options to run the game:
 1.by the jar file.  
 2.by running the class Ex2.  
 
-if you are using the first option, make a folder that contains a folder called "data" (the data folder from the project) and drag the Ex2.jar to the same folder that contains the data folder. run by double click or by the command "java -jar Ex2.jar <id, Game number>" or just "java -jar Ex2.jar" in the command line.  
+if you are using the first option, make a folder that contains a folder called "data" (the data folder from the project) and drag the Ex2.jar to the same folder that contains the data folder. run by double click or by the command "java -jar Ex2.jar id Game number" or just "java -jar Ex2.jar" in the command line.  
 
 ### a simple for running the game by the login frame:  
  
